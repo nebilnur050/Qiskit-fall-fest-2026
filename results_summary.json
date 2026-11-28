@@ -1,0 +1,476 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "qiskit": "2.6.2",
+    "qiskit_nature": "0.8.0",
+    "qiskit_aer": "0.18.4",
+    "qiskit_algorithms": "0.4.0",
+    "pyscf": "2.15.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "pes": {
+    "R_eq_parabolic_A": 0.9217901952677324,
+    "R_eq_spline_A": 0.9134931623995544,
+    "E_min_Ha": -2.8626673718547773,
+    "E_exact_Ha": -2.8626674535539918,
+    "E_HF_Ha": -2.854347712647689,
+    "E_corr_Ha": 0.008319659207088215,
+    "dissociation_limit_Ha": -2.8077839575399746,
+    "D_e_Ha": 0.0548834143148027,
+    "max_abs_vqe_error_Ha": 4.845423093868817e-07,
+    "n_points": 27
+  },
+  "correlation_energy_mHa": {
+    "R_A": [
+      0.45,
+      0.4916666666666667,
+      0.5333333333333333,
+      0.575,
+      0.6166666666666667,
+      0.6583333333333333,
+      0.7,
+      0.7454545454545454,
+      0.7909090909090909,
+      0.8363636363636363,
+      0.8818181818181818,
+      0.9272727272727272,
+      0.9727272727272727,
+      1.018181818181818,
+      1.0636363636363635,
+      1.1090909090909091,
+      1.1545454545454545,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0,
+      2.2,
+      2.4000000000000004,
+      2.6,
+      2.8,
+      3.0
+    ],
+    "E_corr_mHa": [
+      8.575817711376388,
+      8.976431875282742,
+      9.315380149041097,
+      9.582433092990783,
+      9.768037892256665,
+      9.864431178094435,
+      9.86634857996016,
+      9.757947786794396,
+      9.535250676449003,
+      9.203420121871808,
+      8.771697743034323,
+      8.253094832824992,
+      7.663839501390157,
+      7.0225334629521186,
+      6.349055063974429,
+      5.663328063151063,
+      4.984119200114989,
+      4.328018668398492,
+      1.990906833939654,
+      0.7219879324824596,
+      0.21381164398803776,
+      0.054264310334950494,
+      0.012320106770769002,
+      0.0025665147975750813,
+      0.0004960519115471129,
+      8.940586582184551e-05,
+      1.5075800163799613e-05
+    ]
+  },
+  "resources_at_Req": {
+    "Jordan-Wigner (4q)": {
+      "Qubits": 4,
+      "Total Pauli Terms": 27,
+      "Non-Identity Paulis": 26,
+      "Logical Depth": 112,
+      "Logical 2q Gates": 56,
+      "Compiled Depth (L1)": 50,
+      "Compiled 2q Gates (L1)": 22
+    },
+    "Parity (2q reduction)": {
+      "Qubits": 2,
+      "Total Pauli Terms": 9,
+      "Non-Identity Paulis": 8,
+      "Logical Depth": 18,
+      "Logical 2q Gates": 4,
+      "Compiled Depth (L1)": 13,
+      "Compiled 2q Gates (L1)": 2
+    }
+  },
+  "ansatz_comparison": [
+    {
+      "R": 0.55,
+      "mapping": "JW 4q",
+      "ansatz": "UCCSD",
+      "params": 3,
+      "logical_2q": 56,
+      "compiled_2q": 22,
+      "n_electrons": 2.0,
+      "dE": 5.1375792509134044e-11
+    },
+    {
+      "R": 0.55,
+      "mapping": "JW 4q",
+      "ansatz": "RealAmplitudes(reps=1)",
+      "params": 8,
+      "logical_2q": 3,
+      "compiled_2q": 3,
+      "n_electrons": 2.000000661967814,
+      "dE": 6.193463042425407e-05
+    },
+    {
+      "R": 0.55,
+      "mapping": "Parity 2q",
+      "ansatz": "UCCSD",
+      "params": 3,
+      "logical_2q": 4,
+      "compiled_2q": 2,
+      "n_electrons": 2.0,
+      "dE": 5.049471951679152e-11
+    },
+    {
+      "R": 0.55,
+      "mapping": "Parity 2q",
+      "ansatz": "RealAmplitudes(reps=1)",
+      "params": 4,
+      "logical_2q": 1,
+      "compiled_2q": 1,
+      "n_electrons": 2.0,
+      "dE": 1.2695939410889423e-08
+    },
+    {
+      "R": 0.9217901952677324,
+      "mapping": "JW 4q",
+      "ansatz": "UCCSD",
+      "params": 3,
+      "logical_2q": 56,
+      "compiled_2q": 22,
+      "n_electrons": 1.9999999999999998,
+      "dE": 8.169921450473794e-08
+    },
+    {
+      "R": 0.9217901952677324,
+      "mapping": "JW 4q",
+      "ansatz": "RealAmplitudes(reps=1)",
+      "params": 8,
+      "logical_2q": 3,
+      "compiled_2q": 3,
+      "n_electrons": 3.0000000077437026,
+      "dE": -0.2587185881634957
+    },
+    {
+      "R": 0.9217901952677324,
+      "mapping": "Parity 2q",
+      "ansatz": "UCCSD",
+      "params": 3,
+      "logical_2q": 4,
+      "compiled_2q": 2,
+      "n_electrons": 2.0,
+      "dE": 8.170116316819076e-08
+    },
+    {
+      "R": 0.9217901952677324,
+      "mapping": "Parity 2q",
+      "ansatz": "RealAmplitudes(reps=1)",
+      "params": 4,
+      "logical_2q": 1,
+      "compiled_2q": 1,
+      "n_electrons": 2.0,
+      "dE": 3.045221852460145e-09
+    },
+    {
+      "R": 1.5,
+      "mapping": "JW 4q",
+      "ansatz": "UCCSD",
+      "params": 3,
+      "logical_2q": 56,
+      "compiled_2q": 22,
+      "n_electrons": 2.0000000000000004,
+      "dE": 1.98152472208335e-08
+    },
+    {
+      "R": 1.5,
+      "mapping": "JW 4q",
+      "ansatz": "RealAmplitudes(reps=1)",
+      "params": 8,
+      "logical_2q": 3,
+      "compiled_2q": 3,
+      "n_electrons": 2.9999999460300493,
+      "dE": -0.42953700893847246
+    },
+    {
+      "R": 1.5,
+      "mapping": "Parity 2q",
+      "ansatz": "UCCSD",
+      "params": 3,
+      "logical_2q": 4,
+      "compiled_2q": 2,
+      "n_electrons": 2.0,
+      "dE": 1.9807861129095272e-08
+    },
+    {
+      "R": 1.5,
+      "mapping": "Parity 2q",
+      "ansatz": "RealAmplitudes(reps=1)",
+      "params": 4,
+      "logical_2q": 1,
+      "compiled_2q": 1,
+      "n_electrons": 2.0,
+      "dE": 1.0057634280968841e-08
+    },
+    {
+      "R": 2.5,
+      "mapping": "JW 4q",
+      "ansatz": "UCCSD",
+      "params": 3,
+      "logical_2q": 56,
+      "compiled_2q": 22,
+      "n_electrons": 1.9999999999999998,
+      "dE": 5.076290499061997e-09
+    },
+    {
+      "R": 2.5,
+      "mapping": "JW 4q",
+      "ansatz": "RealAmplitudes(reps=1)",
+      "params": 8,
+      "logical_2q": 3,
+      "compiled_2q": 3,
+      "n_electrons": 2.999999978438893,
+      "dE": -0.46578948728618474
+    },
+    {
+      "R": 2.5,
+      "mapping": "Parity 2q",
+      "ansatz": "UCCSD",
+      "params": 3,
+      "logical_2q": 4,
+      "compiled_2q": 2,
+      "n_electrons": 2.0,
+      "dE": 5.077154252575156e-09
+    },
+    {
+      "R": 2.5,
+      "mapping": "Parity 2q",
+      "ansatz": "RealAmplitudes(reps=1)",
+      "params": 4,
+      "logical_2q": 1,
+      "compiled_2q": 1,
+      "n_electrons": 2.0,
+      "dE": 8.720300481712684e-09
+    }
+  ],
+  "noisy_simulation": {
+    "basis_gates": [
+      "rz",
+      "sx",
+      "sxdg",
+      "x",
+      "cx"
+    ],
+    "compiled_two_qubit_gates": {
+      "JW (4q, UCCSD)": {
+        "1": 22,
+        "3": 66,
+        "5": 110
+      },
+      "Parity (2q, UCCSD)": {
+        "1": 2,
+        "3": 6,
+        "5": 10
+      },
+      "Parity (2q, HEA)": {
+        "1": 1,
+        "3": 3,
+        "5": 5
+      }
+    },
+    "compiled_phys_1q_gates": {
+      "JW (4q, UCCSD)": {
+        "1": 30,
+        "3": 90,
+        "5": 150
+      },
+      "Parity (2q, UCCSD)": {
+        "1": 9,
+        "3": 27,
+        "5": 45
+      },
+      "Parity (2q, HEA)": {
+        "1": 8,
+        "3": 24,
+        "5": 40
+      }
+    },
+    "n_seeds": 20,
+    "shots_per_setting": 16384,
+    "noise": {
+      "p1q_physical": 0.002,
+      "p2q": 0.012,
+      "p_readout_true": 0.03,
+      "readout_calibration": "empirical_SPAM"
+    },
+    "zne_noise_amplification_theory": {
+      "linear": 1.2076147288491204,
+      "quadratic": 2.2844583603121373
+    },
+    "pipelines": {
+      "JW (4q, UCCSD) Raw": {
+        "E_mean": -2.5101622082134076,
+        "E_std": 0.00474744098860896,
+        "bias": 0.35250524534058414,
+        "absErr_mean": 0.352505245340584,
+        "absErr_std": 0.00474744098860896,
+        "absErr_median": 0.3525270615376912,
+        "absErr_q25": 0.3497884382123534,
+        "absErr_q75": 0.3563142688809543,
+        "n_within_chem_acc": 0
+      },
+      "JW (4q, UCCSD) Readout (1x)": {
+        "E_mean": -2.5695851094375786,
+        "E_std": 0.00578678971334809,
+        "bias": 0.2930823441164132,
+        "absErr_mean": 0.2930823441164127,
+        "absErr_std": 0.005786789713348091,
+        "absErr_median": 0.293247252149222,
+        "absErr_q25": 0.28745026793137873,
+        "absErr_q75": 0.2990468550771068,
+        "n_within_chem_acc": 0
+      },
+      "JW (4q, UCCSD) + Lin-ZNE": {
+        "E_mean": -2.6904844744011944,
+        "E_std": 0.006569444117689759,
+        "bias": 0.17218297915279734,
+        "absErr_mean": 0.1721829791527974,
+        "absErr_std": 0.006569444117689759,
+        "absErr_median": 0.17100365341377732,
+        "absErr_q25": 0.16724562892381833,
+        "absErr_q75": 0.1775931647377964,
+        "n_within_chem_acc": 0
+      },
+      "JW (4q, UCCSD) + Quad-ZNE": {
+        "E_mean": -2.825490748665459,
+        "E_std": 0.016809430301664385,
+        "bias": 0.037176704888532974,
+        "absErr_mean": 0.0371767048885326,
+        "absErr_std": 0.016809430301664385,
+        "absErr_median": 0.03937698073218088,
+        "absErr_q25": 0.02625183080069471,
+        "absErr_q75": 0.0485374269980533,
+        "n_within_chem_acc": 0
+      },
+      "Parity (2q, UCCSD) Raw": {
+        "E_mean": -2.7816390236485655,
+        "E_std": 0.0015492684425693138,
+        "bias": 0.08102842990542625,
+        "absErr_mean": 0.081028429905426,
+        "absErr_std": 0.0015492684425693138,
+        "absErr_median": 0.0807610403601875,
+        "absErr_q25": 0.07989586671959725,
+        "absErr_q75": 0.08211195641631197,
+        "n_within_chem_acc": 0
+      },
+      "Parity (2q, UCCSD) Readout (1x)": {
+        "E_mean": -2.830037682963295,
+        "E_std": 0.0017791293449393552,
+        "bias": 0.032629770590696605,
+        "absErr_mean": 0.032629770590696404,
+        "absErr_std": 0.0017791293449393552,
+        "absErr_median": 0.03220774512365354,
+        "absErr_q25": 0.03199326438590344,
+        "absErr_q75": 0.03319798788978823,
+        "n_within_chem_acc": 0
+      },
+      "Parity (2q, UCCSD) + Lin-ZNE": {
+        "E_mean": -2.859388800851119,
+        "E_std": 0.003451701745190463,
+        "bias": 0.003278652702872975,
+        "absErr_mean": 0.003931739748602214,
+        "absErr_std": 0.002637686144328279,
+        "absErr_median": 0.003270547650797928,
+        "absErr_q25": 0.002764400082016616,
+        "absErr_q75": 0.004377458410086965,
+        "n_within_chem_acc": 3
+      },
+      "Parity (2q, UCCSD) + Quad-ZNE": {
+        "E_mean": -2.8633651077216307,
+        "E_std": 0.003906790265061189,
+        "bias": -0.0006976541676388948,
+        "absErr_mean": 0.00337834008737683,
+        "absErr_std": 0.0019394517016996663,
+        "absErr_median": 0.0032842272873832012,
+        "absErr_q25": 0.0017538281402799116,
+        "absErr_q75": 0.004491109004083449,
+        "n_within_chem_acc": 5
+      },
+      "Parity (2q, HEA) Raw": {
+        "E_mean": -2.794875237708708,
+        "E_std": 0.0020935471810410817,
+        "bias": 0.06779221584528372,
+        "absErr_mean": 0.06779221584528401,
+        "absErr_std": 0.002093547181041082,
+        "absErr_median": 0.06754103368675568,
+        "absErr_q25": 0.06666136125796684,
+        "absErr_q75": 0.06832596474405805,
+        "n_within_chem_acc": 0
+      },
+      "Parity (2q, HEA) Readout (1x)": {
+        "E_mean": -2.844030107529229,
+        "E_std": 0.0022962042225223383,
+        "bias": 0.018637346024762635,
+        "absErr_mean": 0.01863734602476297,
+        "absErr_std": 0.0022962042225223383,
+        "absErr_median": 0.018459738875709508,
+        "absErr_q25": 0.017374844804489142,
+        "absErr_q75": 0.019273292052043978,
+        "n_within_chem_acc": 0
+      },
+      "Parity (2q, HEA) + Lin-ZNE": {
+        "E_mean": -2.861815959376834,
+        "E_std": 0.0025708806501769732,
+        "bias": 0.0008514941771577966,
+        "absErr_mean": 0.002109717736123962,
+        "absErr_std": 0.0016393481885700976,
+        "absErr_median": 0.0016366965267695655,
+        "absErr_q25": 0.0009082628572378848,
+        "absErr_q75": 0.0028558774791539454,
+        "n_within_chem_acc": 9
+      },
+      "Parity (2q, HEA) + Quad-ZNE": {
+        "E_mean": -2.8623393327595172,
+        "E_std": 0.005719971197376575,
+        "bias": 0.000328120794474529,
+        "absErr_mean": 0.0046308274075232084,
+        "absErr_std": 0.0032028388314735996,
+        "absErr_median": 0.00436294968456874,
+        "absErr_q25": 0.0021583829551090616,
+        "absErr_q75": 0.006812328802101586,
+        "n_within_chem_acc": 5
+      }
+    }
+  },
+  "qpu": null,
+  "qpu_archived_uccsd": {
+    "source_file": "qpu_counts_uccsd.json",
+    "backend": "IQM Resonance",
+    "circuit": "Parity (2q, UCCSD)",
+    "job_id": "01a223e0-3361-73ac-9529-1249ba509957",
+    "physical_qubits": [
+      1,
+      0
+    ],
+    "shots": 4000,
+    "two_qubit_gates_per_circuit": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "energy_raw": -2.8169855555296652,
+    "energy_raw_at_run_time": -2.816985555517219
+  }
+}
