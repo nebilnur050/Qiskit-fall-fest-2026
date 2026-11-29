@@ -95,3 +95,9 @@ AI assistants were used during development to help structure Qiskit boilerplate,
 
 ## Attribution & License
 Adapted from B. Tirado, *Ground-State Energy of a Molecule with VQE*, tutorial notebook, BasQ Qiskit Fall Fest 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) / [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)). Built with Qiskit, Qiskit Nature, Qiskit Aer, and PySCF.
+
+## Team
+- [ahm3tkdr](https://github.com/ahm3tkdr)
+- [nebilnur050](https://github.com/nebilnur050)
+- [FatihDuran01](https://github.com/FatihDuran01)
+- [Ekremwq](https://github.com/Ekremwq)
